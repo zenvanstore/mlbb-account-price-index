@@ -2,11 +2,11 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
 title: "Mobile Legends Account Price Index"
-version: "2026-11-29"
-date-released: "2026-11-29"
+version: "2026-12-07"
+date-released: "2026-12-07"
 license: CC-BY-4.0
 url: "https://zenvan.store/en/indeks-harga-akun-ml"
-abstract: "Median, p25 and p75 of the last listed price of ZenVan-owned Mobile Legends: Bang Bang accounts marked sold between 31 August and 29 November 2026 (n=903), by skin-count band, Collector skin in the listing title, and recorded rank. Groups with fewer than 15 accounts are withheld. Prices are last listed prices, not final deal prices."
+abstract: "Median, p25 and p75 of the last listed price of ZenVan-owned Mobile Legends: Bang Bang accounts marked sold between 8 September and 7 December 2026 (n=996), by skin-count band, Collector skin in the listing title, and recorded rank. Groups with fewer than 15 accounts are withheld. Prices are last listed prices, not final deal prices."
 authors:
   - name: "ZenVan Store (PT ZENVAN JAYA KAYA)"
     website: "https://zenvan.store"

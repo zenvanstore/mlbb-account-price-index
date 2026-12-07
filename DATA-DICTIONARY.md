@@ -22,3 +22,17 @@ Column names and several values are in Indonesian, identical to the download on 
 - `skin`: bands of the account's skin count: `0-99`, `100-199`, `200-299`, `300-399`, `400-499`, `500+`.
 - `collector`: `dengan-collector` if the listing title names a Collector skin, otherwise `tanpa-collector`. Collection-level labels such as "Mega Collector" do not count.
 - `rank`: recorded rank; all Mythic sub-tiers are merged into `Mythic`.
+
+## File: `data/<snapshot date>/tren-mingguan.csv` (from 2026-12-07)
+
+UTF-8, comma separated, CRLF line endings.
+
+| Column | Meaning (EN) | Arti (ID) |
+|---|---|---|
+| `minggu_mulai` | Monday of the week (YYYY-MM-DD, Jakarta time, by sold date) | Senin awal minggu |
+| `minggu_akhir` | Sunday of the week | Minggu akhir |
+| `n_akun` | Sold accounts in the week | Jumlah akun terjual |
+| `median_idr` | Median last listed price (Rp); empty if withheld | Median harga tayang terakhir |
+| `p25_idr` | 25th percentile (Rp); empty if withheld | Persentil 25 |
+| `p75_idr` | 75th percentile (Rp); empty if withheld | Persentil 75 |
+| `status` | `diterbitkan` or `disembunyikan_n_kurang_dari_15` | Status terbit |

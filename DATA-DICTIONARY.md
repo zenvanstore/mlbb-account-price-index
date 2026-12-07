@@ -1,6 +1,6 @@
 # Data dictionary · Kamus kolom
 
-File: `data/<snapshot date>/indeks-harga-akun-ml.csv`. UTF-8, comma separated, CRLF line endings.
+File: `data/<snapshot date>/indeks-harga-akun-ml.csv`. UTF-8, comma separated, LF line endings.
 Column names and several values are in Indonesian, identical to the download on zenvan.store.
 
 | Column | Meaning (EN) | Arti (ID) |

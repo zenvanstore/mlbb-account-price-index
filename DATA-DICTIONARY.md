@@ -25,7 +25,7 @@ Column names and several values are in Indonesian, identical to the download on 
 
 ## File: `data/<snapshot date>/tren-mingguan.csv` (from 2026-12-07)
 
-UTF-8, comma separated, CRLF line endings.
+UTF-8, comma separated, LF line endings.
 
 | Column | Meaning (EN) | Arti (ID) |
 |---|---|---|

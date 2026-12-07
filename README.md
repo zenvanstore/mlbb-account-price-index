@@ -16,6 +16,12 @@ The site recomputes the figures daily. Each folder here is a frozen copy taken o
 | Folder | Window (sold date, Jakarta time) | Accounts in window |
 |---|---|---|
 | `data/2026-11-29/` | 31 August – 29 November 2026 | 903 |
+| `data/2026-12-07/` | 8 September – 7 December 2026 | 996 |
+
+### Weekly trend
+`data/2026-12-07/tren-mingguan.csv`: one row per week (Monday to Sunday, Jakarta time, by sold date), 7 September – 6 December 2026, 13 weeks, 995 accounts. Same price definition as the index (last listed price of sold ZenVan accounts), median plus p25 and p75. Weeks with fewer than 15 accounts would have empty price columns (none in this snapshot).
+
+Read with care: the weekly median moves with the MIX of accounts sold that week (more small accounts sold = lower median), not only with market prices. Do not read a falling weekly median as "accounts got cheaper" without checking the skin-band table.
 
 ### Method
 - Computed from the last listed price of ZenVan accounts that actually sold: not asking prices of unsold accounts, and not scraped listings.
@@ -26,7 +32,7 @@ The site recomputes the figures daily. Each folder here is a frozen copy taken o
 ### Limits (read before quoting)
 - **Price is the last listed price on zenvan.store, not the final deal price.** Most of these accounts sold through other channels whose realised price we do not record.
 - One seller's stock. It is not a survey of the whole market.
-- One time window, **not a trend series**. Sold dates have only been stamped automatically since mid-2026.
+- Weekly series starts 7 September 2026; sold dates have only been stamped automatically since mid-2026, so there is no longer history.
 - Accounts with no recorded sold date are excluded (170 of 1346 sold accounts on record at this snapshot).
 - Skin-count bands and the Collector flag come from listing data and titles. The Collector flag is a lower bound: an account may own a Collector skin that its title does not mention.
 - Differences between groups do not show cause. For example, accounts with a Collector skin usually also have more skins.
@@ -35,7 +41,7 @@ The site recomputes the figures daily. Each folder here is a frozen copy taken o
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). This licence covers the Price Index files in this repository only. Attribution may be a plain mention or a link, and the link may be `rel="nofollow"`.
 
 Suggested citation:
-> ZenVan Store (2026). *Mobile Legends Account Price Index*, window 31 August – 29 November 2026 (n=903). https://zenvan.store/en/indeks-harga-akun-ml
+> ZenVan Store (2026). *Mobile Legends Account Price Index*, window 8 September – 7 December 2026 (n=996). https://zenvan.store/en/indeks-harga-akun-ml
 
 See [`CITATION.cff`](CITATION.cff) and the column reference in [`DATA-DICTIONARY.md`](DATA-DICTIONARY.md).
 
@@ -53,6 +59,12 @@ Angka di situs dihitung ulang tiap hari. Tiap folder di sini adalah salinan beku
 | Folder | Jendela (tanggal terjual, WIB) | Akun dalam jendela |
 |---|---|---|
 | `data/2026-11-29/` | 31 Agustus – 29 November 2026 | 903 |
+| `data/2026-12-07/` | 8 September – 7 Desember 2026 | 996 |
+
+### Tren mingguan
+`data/2026-12-07/tren-mingguan.csv`: satu baris per minggu (Senin sampai Minggu, waktu Jakarta, menurut tanggal terjual), 7 September sampai 6 Desember 2026, 13 minggu, 995 akun. Definisi harga sama dengan indeks (harga tayang terakhir akun ZenVan yang terjual), median plus p25 dan p75. Minggu dengan kurang dari 15 akun akan dikosongkan kolom harganya (tidak ada di snapshot ini).
+
+Baca hati-hati: median mingguan ikut bergerak karena CAMPURAN akun yang terjual minggu itu (lebih banyak akun kecil terjual = median turun), bukan hanya karena harga pasar. Jangan membaca median mingguan yang turun sebagai "akun makin murah" tanpa mengecek tabel per rentang skin.
 
 ### Metode
 - Dihitung dari harga tayang terakhir akun ZenVan yang benar-benar terjual: bukan harga pasang akun yang belum laku, bukan hasil scraping.
@@ -63,7 +75,7 @@ Angka di situs dihitung ulang tiap hari. Tiap folder di sini adalah salinan beku
 ### Batasan (baca sebelum mengutip)
 - **Harga adalah harga tayang terakhir di zenvan.store, bukan harga deal.** Sebagian besar akun laku lewat kanal lain yang harga akhirnya tidak kami catat.
 - Stok satu penjual, bukan survei seluruh pasar.
-- Satu jendela waktu, **bukan grafik tren**.
+- Seri mingguan mulai 7 September 2026; tanggal terjual baru dicap otomatis sejak pertengahan 2026, jadi belum ada riwayat yang lebih panjang.
 - Akun tanpa tanggal terjual tercatat tidak dimasukkan (170 dari 1346 akun terjual di catatan pada snapshot ini).
 - Penanda Collector diambil dari judul listing, jadi merupakan batas bawah.
 - Selisih antar kelompok tidak membuktikan sebab.
@@ -71,7 +83,7 @@ Angka di situs dihitung ulang tiap hari. Tiap folder di sini adalah salinan beku
 ### Lisensi dan cara mengutip
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.id), berlaku hanya untuk berkas Indeks Harga di repo ini. Atribusi boleh berupa sebutan atau tautan, termasuk tautan `rel="nofollow"`.
 
-> ZenVan Store (2026). *Indeks Harga Akun Mobile Legends*, jendela 31 Agustus – 29 November 2026 (n=903). https://zenvan.store/indeks-harga-akun-ml
+> ZenVan Store (2026). *Indeks Harga Akun Mobile Legends*, jendela 8 September – 7 Desember 2026 (n=996). https://zenvan.store/indeks-harga-akun-ml
 
 ### Catatan
 Jual beli akun game melanggar ketentuan layanan Moonton dan berisiko kena sanksi akun. ZenVan Store tidak berafiliasi dengan Moonton dan tidak didukung olehnya. Dataset ini hanya berisi agregat: tanpa ID akun, tanpa pengenal listing, tanpa data pribadi.

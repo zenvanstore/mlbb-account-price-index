@@ -1,0 +1,18 @@
+dimensi,kelompok,label,n_akun,median_idr,p25_idr,p75_idr,status,jendela_mulai,jendela_akhir
+overall,semua,Semua akun terjual,996,727000,389000,1100000,diterbitkan,2026-09-08,2026-12-07
+skin,0-99,0–99 skin,67,300000,267000,313500,diterbitkan,2026-09-08,2026-12-07
+skin,100-199,100–199 skin,228,350000,306500,528750,diterbitkan,2026-09-08,2026-12-07
+skin,200-299,200–299 skin,282,635500,433250,800000,diterbitkan,2026-09-08,2026-12-07
+skin,300-399,300–399 skin,233,904000,767000,1125000,diterbitkan,2026-09-08,2026-12-07
+skin,400-499,400–499 skin,128,1403500,1118250,1900000,diterbitkan,2026-09-08,2026-12-07
+skin,500+,500+ skin,58,2575000,2091250,3369750,diterbitkan,2026-09-08,2026-12-07
+collector,dengan-collector,Judul menyebut skin Collector,618,735000,397250,1100000,diterbitkan,2026-09-08,2026-12-07
+collector,tanpa-collector,Judul tanpa skin Collector,378,706500,385000,1049250,diterbitkan,2026-09-08,2026-12-07
+rank,Mythic,Mythic,521,791000,427000,1150000,diterbitkan,2026-09-08,2026-12-07
+rank,Legend,Legend,241,650000,377000,1027000,diterbitkan,2026-09-08,2026-12-07
+rank,Epic,Epic,189,685000,377000,950000,diterbitkan,2026-09-08,2026-12-07
+rank,Immortal,Immortal,27,847000,653000,1212000,diterbitkan,2026-09-08,2026-12-07
+rank,Grandmaster,Grandmaster,15,650000,345000,795000,diterbitkan,2026-09-08,2026-12-07
+rank,Elite,Elite,1,,,,disembunyikan_n_kurang_dari_15,2026-09-08,2026-12-07
+rank,Master,Master,1,,,,disembunyikan_n_kurang_dari_15,2026-09-08,2026-12-07
+rank,Warrior,Warrior,1,,,,disembunyikan_n_kurang_dari_15,2026-09-08,2026-12-07

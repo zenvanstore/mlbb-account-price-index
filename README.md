@@ -3,6 +3,9 @@
 Published by **ZenVan Store** (PT ZENVAN JAYA KAYA). Canonical page, always the newest figures:
 **https://zenvan.store/indeks-harga-akun-ml** · English: https://zenvan.store/en/indeks-harga-akun-ml
 
+
+**Publisher / Penerbit:** PT ZENVAN JAYA KAYA, SK AHU-A125255.AH.01.30.Tahun 2026, NIB 2709260019928. Terdaftar sebagai PSE Lingkup Privat di Komdigi sejak 23 November 2026 (PB UMKU No. 270926001992800000001), cek di pse.komdigi.go.id (cari "zenvan"). Registered as a private-scope Electronic System Operator with Indonesia's Ministry of Communication and Digital Affairs.
+
 [English](#english) · [Bahasa Indonesia](#bahasa-indonesia)
 
 ## English

@@ -1,0 +1,25 @@
+{
+  "upload_type": "dataset",
+  "title": "Mobile Legends Account Price Index",
+  "creators": [
+    {
+      "name": "ZenVan Store (PT ZENVAN JAYA KAYA)"
+    }
+  ],
+  "description": "<p>Median, p25 and p75 of the last listed price of ZenVan-owned Mobile Legends: Bang Bang accounts marked sold, by skin-count band, Collector skin in the listing title, and recorded rank. Groups with fewer than 15 accounts are withheld. Prices are last listed prices, not final deal prices. Each release states its own sale window and sample size in the README and data folder.</p><p>Buying or selling game accounts breaks Moonton's terms of service and carries a risk of suspension. ZenVan Store is not affiliated with or endorsed by Moonton. Mobile Legends: Bang Bang is a trademark of its owner. This dataset contains aggregates only: no account IDs, no listing identifiers, no personal data.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Mobile Legends",
+    "price index",
+    "game accounts",
+    "Indonesia"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zenvan.store/en/indeks-harga-akun-ml",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    }
+  ]
+}

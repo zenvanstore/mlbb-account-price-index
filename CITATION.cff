@@ -5,6 +5,14 @@ title: "Mobile Legends Account Price Index"
 version: "2026-12-08"
 date-released: "2026-12-08"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25164988
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25164988
+    description: "Zenodo, version v2026.12 (December 2026 edition)"
+  - type: doi
+    value: 10.5281/zenodo.25164987
+    description: "Zenodo concept DOI, resolves to the latest version"
 url: "https://zenvan.store/en/indeks-harga-akun-ml"
 abstract: "Median, p25 and p75 of the last listed price of ZenVan-owned Mobile Legends: Bang Bang accounts marked sold between 9 September and 7 December 2026 (n=1018; December 2026 edition, median Rp720,000), by skin-count band, Collector skin in the listing title, and recorded rank. Groups with fewer than 15 accounts are withheld. Prices are last listed prices, not final deal prices."
 authors:

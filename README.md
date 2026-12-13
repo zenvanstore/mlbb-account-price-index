@@ -1,5 +1,7 @@
 # Mobile Legends Account Price Index · Indeks Harga Akun Mobile Legends
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25164988.svg)](https://doi.org/10.5281/zenodo.25164988)
+
 Published by **ZenVan Store** (PT ZENVAN JAYA KAYA). Canonical page, always the newest figures:
 **https://zenvan.store/indeks-harga-akun-ml** · English: https://zenvan.store/en/indeks-harga-akun-ml
 
@@ -53,6 +55,13 @@ Suggested citation:
 
 See [`CITATION.cff`](CITATION.cff) and the column reference in [`DATA-DICTIONARY.md`](DATA-DICTIONARY.md).
 
+### How to cite
+Version v2026.12 (December 2026 edition, `data/2026-12-08/`) is archived on Zenodo with DOI [10.5281/zenodo.25164988](https://doi.org/10.5281/zenodo.25164988).
+
+> ZenVan Store (PT ZENVAN JAYA KAYA) (2026). *Mobile Legends Account Price Index* (Version v2026.12) [Data set]. Zenodo. CC BY 4.0. https://doi.org/10.5281/zenodo.25164988
+
+Cite the DOI when you quote the December 2026 edition; link the canonical page above for the newest daily figures.
+
 ### Notice
 Buying or selling game accounts breaks Moonton's terms of service and carries a risk of suspension. ZenVan Store is not affiliated with or endorsed by Moonton. Mobile Legends: Bang Bang is a trademark of its owner. This dataset contains aggregates only: no account IDs, no listing identifiers, no personal data.
 
@@ -97,6 +106,13 @@ Baca hati-hati: median mingguan ikut bergerak karena CAMPURAN akun yang terjual 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.id), berlaku hanya untuk berkas Indeks Harga di repo ini. Atribusi boleh berupa sebutan atau tautan, termasuk tautan `rel="nofollow"`.
 
 > ZenVan Store (2026). *Indeks Harga Akun Mobile Legends*, edisi Desember 2026, jendela 9 September sampai 7 Desember 2026 (n=1018, median harga tayang terakhir Rp720.000). https://zenvan.store/indeks-harga-akun-ml
+
+### Cara mengutip
+Versi v2026.12 (edisi Desember 2026, `data/2026-12-08/`) diarsipkan di Zenodo dengan DOI [10.5281/zenodo.25164988](https://doi.org/10.5281/zenodo.25164988).
+
+> ZenVan Store (PT ZENVAN JAYA KAYA) (2026). *Mobile Legends Account Price Index* (Versi v2026.12) [Dataset]. Zenodo. CC BY 4.0. https://doi.org/10.5281/zenodo.25164988
+
+Sebutkan DOI bila mengutip edisi Desember 2026; tautkan halaman kanonik di atas untuk angka harian terbaru.
 
 ### Catatan
 Jual beli akun game melanggar ketentuan layanan Moonton dan berisiko kena sanksi akun. ZenVan Store tidak berafiliasi dengan Moonton dan tidak didukung olehnya. Dataset ini hanya berisi agregat: tanpa ID akun, tanpa pengenal listing, tanpa data pribadi.
